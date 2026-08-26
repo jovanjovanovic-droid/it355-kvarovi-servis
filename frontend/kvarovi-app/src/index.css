@@ -1,0 +1,111 @@
+:root {
+  --plava: #2563eb;
+  --tamna: #1e293b;
+  --siva: #64748b;
+  --pozadina: #f8fafc;
+  --zelena: #16a34a;
+  --crvena: #dc2626;
+  --narandzasta: #d97706;
+  --border: #e2e8f0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--pozadina);
+  color: var(--tamna);
+}
+
+.navbar {
+  background: var(--tamna);
+  color: white;
+  padding: 14px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-right: 18px;
+  opacity: 0.9;
+  font-size: 0.95rem;
+}
+
+.navbar a:hover { opacity: 1; }
+
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.kartica {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.forma-red {
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.forma-red label { font-weight: 600; font-size: 0.88rem; }
+
+input, select, textarea {
+  padding: 9px 11px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.92rem;
+  font-family: inherit;
+}
+
+.dugme {
+  background: var(--plava);
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.dugme.sekundarno { background: white; color: var(--tamna); border: 1px solid var(--border); }
+.dugme.opasnost { background: var(--crvena); }
+.dugme.uspeh { background: var(--zelena); }
+
+.oznaka {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.oznaka.prijavljeno { background: #dbeafe; color: var(--plava); }
+.oznaka.u_obradi { background: #fef3c7; color: var(--narandzasta); }
+.oznaka.reseno { background: #dcfce7; color: var(--zelena); }
+.oznaka.odbijeno { background: #fee2e2; color: var(--crvena); }
+
+.greska {
+  background: #fee2e2;
+  color: var(--crvena);
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
+th { background: #f1f5f9; }
+
+.sitno { color: var(--siva); font-size: 0.85rem; }
